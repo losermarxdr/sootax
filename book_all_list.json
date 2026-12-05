@@ -13825,5 +13825,49 @@
     "URL": "https://sootax.co.kr/6916",
     "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6916.jpg",
     "DateAdded": "2026-11-27"
+  },
+  {
+    "key": "6921",
+    "NO": "9500010",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "한스 울리히 굼브레히트",
+    "도서명": "코젤렉의 개념사 사전 13 - 근대적 / 근대성, 근대",
+    "URL": "https://sootax.co.kr/6921",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6921.jpg",
+    "DateAdded": "2026-12-06"
+  },
+  {
+    "key": "6922",
+    "NO": "9500020",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "프리드리히 빌헬름 요제프 셸링",
+    "도서명": "조형예술과 자연의 관계",
+    "URL": "https://sootax.co.kr/6922",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6922.jpg",
+    "DateAdded": "2026-12-06"
+  },
+  {
+    "key": "6923",
+    "NO": "9500030",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "게오르그 빌헬름 프리드리히 헤겔",
+    "도서명": "교수취임 연설문",
+    "URL": "https://sootax.co.kr/6923",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6923.jpg",
+    "DateAdded": "2026-12-06"
+  },
+  {
+    "key": "6924",
+    "NO": "9500040",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "루이즈 영",
+    "도서명": "일본의 총력제국",
+    "URL": "https://sootax.co.kr/6924",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6924.jpg",
+    "DateAdded": "2026-12-06"
   }
 ]
