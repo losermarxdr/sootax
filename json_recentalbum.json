@@ -1,5 +1,93 @@
 [
   {
+    "ID": 4400,
+    "장르": "B 2026-3",
+    "아티스트": "Jimmy Smith",
+    "앨범": "Back At The Chicken Shack",
+    "DateAdded": "2026-12-12T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4400.jpg"
+  },
+  {
+    "ID": 4399,
+    "장르": "B 2026-3",
+    "아티스트": "Sonny Rollins",
+    "앨범": "Newk's Time",
+    "DateAdded": "2026-12-12T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4399.jpg"
+  },
+  {
+    "ID": 4398,
+    "장르": "B 2026-3",
+    "아티스트": "Bud Powell",
+    "앨범": "The Scene Changes: The Amazing Bud Powell, Vol. 5",
+    "DateAdded": "2026-12-12T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4398.jpg"
+  },
+  {
+    "ID": 4397,
+    "장르": "B 2026-3",
+    "아티스트": "Hank Mobley",
+    "앨범": "Dippin'",
+    "DateAdded": "2026-12-12T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4397.jpg"
+  },
+  {
+    "ID": 4396,
+    "장르": "B 2026-3",
+    "아티스트": "Duke Jordan",
+    "앨범": "Flight To Jordan",
+    "DateAdded": "2026-12-12T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4396.jpg"
+  },
+  {
+    "ID": 4395,
+    "장르": "B 2026-3",
+    "아티스트": "Freddie Hubbard",
+    "앨범": "Open Sesame",
+    "DateAdded": "2026-12-12T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4395.jpg"
+  },
+  {
+    "ID": 4394,
+    "장르": "B 2026-3",
+    "아티스트": "Herbie Hancock",
+    "앨범": "Empyrean Isles",
+    "DateAdded": "2026-12-12T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4394.jpg"
+  },
+  {
+    "ID": 4393,
+    "장르": "B 2026-3",
+    "아티스트": "Grant Green",
+    "앨범": "The Latin Bit",
+    "DateAdded": "2026-12-12T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4393.jpg"
+  },
+  {
+    "ID": 4392,
+    "장르": "B 2026-3",
+    "아티스트": "Dexter Gordon",
+    "앨범": "Our Man In Paris",
+    "DateAdded": "2026-12-12T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4392.jpg"
+  },
+  {
+    "ID": 4391,
+    "장르": "B 2026-3",
+    "아티스트": "Christian Escoudé",
+    "앨범": "Catalogne",
+    "DateAdded": "2026-12-12T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4391.jpg"
+  },
+  {
+    "ID": 4390,
+    "장르": "B 2026-2",
+    "아티스트": "Bic Runga",
+    "앨범": "Beautiful Collision",
+    "DateAdded": "2026-11-17T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4390.jpg"
+  },
+  {
     "ID": 4389,
     "장르": "B 2026-2",
     "아티스트": "Mumford & Sons",
@@ -150,93 +238,5 @@
     "앨범": "Linus & Lucy: The Music Of Vince Guaraldi",
     "DateAdded": "2026-10-10T00:00:00Z",
     "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4371.jpg"
-  },
-  {
-    "ID": 4370,
-    "장르": "B 2026-1",
-    "아티스트": "Bruce Lee Band",
-    "앨범": "Peace & Unity",
-    "DateAdded": "2026-10-10T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4370.jpg"
-  },
-  {
-    "ID": 4369,
-    "장르": "B 2026-1",
-    "아티스트": "David Bowie",
-    "앨범": "'Hours...'",
-    "DateAdded": "2026-10-10T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4369.jpg"
-  },
-  {
-    "ID": 4368,
-    "장르": "B 2026-1",
-    "아티스트": "Miki Howard",
-    "앨범": "Miki Sings Billie: A Tribute To Billie Holiday",
-    "DateAdded": "2026-10-10T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4368.jpg"
-  },
-  {
-    "ID": 4367,
-    "장르": "B 2026-1",
-    "아티스트": "Red Hot Chili Peppers",
-    "앨범": "What Hits!?",
-    "DateAdded": "2026-10-10T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4367.jpg"
-  },
-  {
-    "ID": 4366,
-    "장르": "B 2026-1",
-    "아티스트": "Enya",
-    "앨범": "Paint The Sky With Stars: The Best Of Enya",
-    "DateAdded": "2026-10-10T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4366.jpg"
-  },
-  {
-    "ID": 4365,
-    "장르": "B 2026-1",
-    "아티스트": "Diana Ross",
-    "앨범": "Voice Of Love",
-    "DateAdded": "2026-10-10T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4365.jpg"
-  },
-  {
-    "ID": 4364,
-    "장르": "Gardiner – The Complete Recordings on Erato",
-    "아티스트": "John Eliot Gardiner",
-    "앨범": "J64 England, My England: The Story of Henry Purcell",
-    "DateAdded": "2026-09-28T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4364.jpg"
-  },
-  {
-    "ID": 4363,
-    "장르": "Gardiner – The Complete Recordings on Erato",
-    "아티스트": "John Eliot Gardiner",
-    "앨범": "J63 Gluck: Le Pèlerin de la Mecque (La Rencontre imprévue) [Disc 2]",
-    "DateAdded": "2026-09-28T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4363.jpg"
-  },
-  {
-    "ID": 4362,
-    "장르": "Gardiner – The Complete Recordings on Erato",
-    "아티스트": "John Eliot Gardiner",
-    "앨범": "J62 Gluck: Le Pèlerin de la Mecque (La Rencontre imprévue) [Disc 1]",
-    "DateAdded": "2026-09-28T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4362.jpg"
-  },
-  {
-    "ID": 4361,
-    "장르": "Gardiner – The Complete Recordings on Erato",
-    "아티스트": "John Eliot Gardiner",
-    "앨범": "J61 Tchaikovsky, Glazunov, Rimsky-Korsakov & Cui: Works for Cello and Orchestra",
-    "DateAdded": "2026-09-28T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4361.jpg"
-  },
-  {
-    "ID": 4360,
-    "장르": "Gardiner – The Complete Recordings on Erato",
-    "아티스트": "John Eliot Gardiner",
-    "앨범": "J60 Berlioz: Les Nuits d’été & Mélodies",
-    "DateAdded": "2026-09-28T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4360.jpg"
   }
 ]
