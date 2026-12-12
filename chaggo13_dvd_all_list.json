@@ -1,5 +1,59 @@
 [
   {
+    "key": 1384,
+    "Genre": "Opera",
+    "Title": "Tchaikovsky: None But the Lonely Heart / Olesya Golovneva, Kelsey Lauritano [Blu-ray]",
+    "URL": "https://changgo13.tistory.com/1384",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1384.jpg",
+    "Tags": "['Kelsey Lauritano', 'Olesya Golovneva', 'Tchaikovsky']",
+    "DateAdded": "2026-12-13"
+  },
+  {
+    "key": 1383,
+    "Genre": "Opera",
+    "Title": "Bartók: Duke Bluebeard’s Castle & Poulenc: La Voix Humaine / Salonen, Relyea, Hannigan [Blu-ray]",
+    "URL": "https://changgo13.tistory.com/1383",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1383.jpg",
+    "Tags": "['Barbara Hannigan', 'Esa-Pekka Salonen', 'Ekaterina Gubanova', 'John Relyea']",
+    "DateAdded": "2026-12-13"
+  },
+  {
+    "key": 1382,
+    "Genre": "Opera",
+    "Title": "Puccini: Tosca / Sinopoli, Behrens, Domingo [DVD]",
+    "URL": "https://changgo13.tistory.com/1382",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1382.jpg",
+    "Tags": "['Giuseppe Sinopoli', 'Hildegard Behrens', 'Plácido Domingo']",
+    "DateAdded": "2026-12-13"
+  },
+  {
+    "key": 1381,
+    "Genre": "Classical",
+    "Title": "The Metropolitan Opera Centennial Gala [DVD]",
+    "URL": "https://changgo13.tistory.com/1381",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1381.jpg",
+    "Tags": "['Birgit Nilsson', 'Joan Sutherland', 'Luciano Pavarotti', 'Mirella Freni']",
+    "DateAdded": "2026-12-13"
+  },
+  {
+    "key": 1380,
+    "Genre": "Rock_Pop",
+    "Title": "Pink Floyd - Delicate Sound Of Thunder [DVD]",
+    "URL": "https://changgo13.tistory.com/1380",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1380.jpg",
+    "Tags": "['pink floyd']",
+    "DateAdded": "2026-12-13"
+  },
+  {
+    "key": 1379,
+    "Genre": "Jazz_Blues",
+    "Title": "B.B. King – Live [DVD]",
+    "URL": "https://changgo13.tistory.com/1379",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1379.jpg",
+    "Tags": "['B.B. King']",
+    "DateAdded": "2026-12-13"
+  },
+  {
     "key": 1378,
     "Genre": "Opera",
     "Title": "Wagner: Götterdämmerung / Barenboim, Jerusalem, Evans [Blu-ray]",
