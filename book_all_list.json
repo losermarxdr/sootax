@@ -13869,5 +13869,38 @@
     "URL": "https://sootax.co.kr/6924",
     "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6924.jpg",
     "DateAdded": "2026-12-06"
+  },
+  {
+    "key": "6934",
+    "NO": "9500010",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "어니스트 베커",
+    "도서명": "악에서 벗어나기",
+    "URL": "https://sootax.co.kr/6934",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6934.jpg",
+    "DateAdded": "2026-12-13"
+  },
+  {
+    "key": "6935",
+    "NO": "9500020",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "아우구스티누스",
+    "도서명": "참된 종교",
+    "URL": "https://sootax.co.kr/6935",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6935.jpg",
+    "DateAdded": "2026-12-13"
+  },
+  {
+    "key": "6936",
+    "NO": "9500030",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "홍진기",
+    "도서명": "사고외주",
+    "URL": "https://sootax.co.kr/6936",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6936.jpg",
+    "DateAdded": "2026-12-13"
   }
 ]
