@@ -13902,5 +13902,49 @@
     "URL": "https://sootax.co.kr/6936",
     "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6936.jpg",
     "DateAdded": "2026-12-13"
+  },
+  {
+    "key": "6945",
+    "NO": "9500040",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "제니퍼 래트너-로젠하겐",
+    "도서명": "미국 지성사 | 교유서가 첫단추 시리즈 66",
+    "URL": "https://sootax.co.kr/6945",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6945.jpg",
+    "DateAdded": "2026-12-21"
+  },
+  {
+    "key": "6946",
+    "NO": "9500050",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "브뤼노 라투르, 스티브 울거",
+    "도서명": "실험실 생활",
+    "URL": "https://sootax.co.kr/6946",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6946.jpg",
+    "DateAdded": "2026-12-21"
+  },
+  {
+    "key": "6947",
+    "NO": "9500060",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "연갑수, 주진오, 도면회",
+    "도서명": "한국근대사 1 | 한국역사연구회시대사총서 7",
+    "URL": "https://sootax.co.kr/6947",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6947.jpg",
+    "DateAdded": "2026-12-21"
+  },
+  {
+    "key": "6948",
+    "NO": "9500070",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "김정인, 이준식, 이송순",
+    "도서명": "한국근대사 2 | 한국역사연구회시대사총서 8",
+    "URL": "https://sootax.co.kr/6948",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6948.jpg",
+    "DateAdded": "2026-12-21"
   }
 ]
