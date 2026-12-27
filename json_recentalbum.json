@@ -1,5 +1,117 @@
 [
   {
+    "ID": 4414,
+    "장르": "B 2026-4",
+    "아티스트": "Jonny Lang",
+    "앨범": "Long Time Coming",
+    "DateAdded": "2026-12-21T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4414.jpg"
+  },
+  {
+    "ID": 4413,
+    "장르": "B 2026-4",
+    "아티스트": "Patti Austin",
+    "앨범": "Street Of Dreams",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4413.jpg"
+  },
+  {
+    "ID": 4412,
+    "장르": "B 2026-4",
+    "아티스트": "Harry Connick Jr.",
+    "앨범": "When Harry Met Sally...",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4412.jpg"
+  },
+  {
+    "ID": 4411,
+    "장르": "B 2026-4",
+    "아티스트": "Ben Harper",
+    "앨범": "Burn To Shine",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4411.jpg"
+  },
+  {
+    "ID": 4410,
+    "장르": "B 2026-4",
+    "아티스트": "Nils Landgren Funk Unit",
+    "앨범": "Live In Stockholm",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4410.jpg"
+  },
+  {
+    "ID": 4409,
+    "장르": "B 2026-4",
+    "아티스트": "Dave Koz",
+    "앨범": "The Dance",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4409.jpg"
+  },
+  {
+    "ID": 4408,
+    "장르": "B 2026-4",
+    "아티스트": "Vince Gill",
+    "앨범": "High Lonesome Sound",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4408.jpg"
+  },
+  {
+    "ID": 4407,
+    "장르": "B 2026-4",
+    "아티스트": "Jevetta Steele",
+    "앨범": "Here It Is",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4407.jpg"
+  },
+  {
+    "ID": 4406,
+    "장르": "B 2026-4",
+    "아티스트": "Carrie Underwood",
+    "앨범": "Some Hearts",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4406.jpg"
+  },
+  {
+    "ID": 4405,
+    "장르": "B 2026-4",
+    "아티스트": "Oscar Peterson",
+    "앨범": "Get Happy",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4405.jpg"
+  },
+  {
+    "ID": 4404,
+    "장르": "B 2026-4",
+    "아티스트": "James Morrison",
+    "앨범": "The Awakening",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4404.jpg"
+  },
+  {
+    "ID": 4403,
+    "장르": "B 2026-4",
+    "아티스트": "Julie London",
+    "앨범": "Julie Sings Love",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4403.jpg"
+  },
+  {
+    "ID": 4402,
+    "장르": "B 2026-4",
+    "아티스트": "Julio Iglesias",
+    "앨범": "Starry Night",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4402.jpg"
+  },
+  {
+    "ID": 4401,
+    "장르": "B 2026-4",
+    "아티스트": "Tragicomedia",
+    "앨범": "Notenbüchlein für Anna Magdalena Bach",
+    "DateAdded": "2026-12-20T00:00:00Z",
+    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4401.jpg"
+  },
+  {
     "ID": 4400,
     "장르": "B 2026-3",
     "아티스트": "Jimmy Smith",
@@ -81,7 +193,7 @@
   },
   {
     "ID": 4390,
-    "장르": "B 2026-2",
+    "장르": "B 2026",
     "아티스트": "Bic Runga",
     "앨범": "Beautiful Collision",
     "DateAdded": "2026-11-17T00:00:00Z",
@@ -89,7 +201,7 @@
   },
   {
     "ID": 4389,
-    "장르": "B 2026-2",
+    "장르": "B 2026",
     "아티스트": "Mumford & Sons",
     "앨범": "Babel",
     "DateAdded": "2026-11-05T00:00:00Z",
@@ -97,7 +209,7 @@
   },
   {
     "ID": 4388,
-    "장르": "B 2026-2",
+    "장르": "B 2026",
     "아티스트": "Travis",
     "앨범": "The Invisible Band",
     "DateAdded": "2026-11-05T00:00:00Z",
@@ -105,7 +217,7 @@
   },
   {
     "ID": 4387,
-    "장르": "B 2026-2",
+    "장르": "B 2026",
     "아티스트": "Travis",
     "앨범": "Where You Stand",
     "DateAdded": "2026-11-05T00:00:00Z",
@@ -113,7 +225,7 @@
   },
   {
     "ID": 4386,
-    "장르": "B 2026-2",
+    "장르": "B 2026",
     "아티스트": "이상은",
     "앨범": "1991-1999 Best Album : Don't Say That Was Yesterday",
     "DateAdded": "2026-11-05T00:00:00Z",
@@ -121,122 +233,10 @@
   },
   {
     "ID": 4385,
-    "장르": "B 2026-2",
+    "장르": "B 2026",
     "아티스트": "Santana",
     "앨범": "The Game Of Love [Single]",
     "DateAdded": "2026-11-05T00:00:00Z",
     "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4385.jpg"
-  },
-  {
-    "ID": 4384,
-    "장르": "B 2026-2",
-    "아티스트": "Lacrimosa",
-    "앨범": "Lichtgestalt",
-    "DateAdded": "2026-11-05T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4384.jpg"
-  },
-  {
-    "ID": 4383,
-    "장르": "B 2026-2",
-    "아티스트": "劉德華",
-    "앨범": "愛意",
-    "DateAdded": "2026-11-05T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4383.jpg"
-  },
-  {
-    "ID": 4382,
-    "장르": "B 2026-2",
-    "아티스트": "葉蒨文",
-    "앨범": "與你又過一天",
-    "DateAdded": "2026-11-05T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4382.jpg"
-  },
-  {
-    "ID": 4381,
-    "장르": "B 2026-2",
-    "아티스트": "陳慧琳",
-    "앨범": "星夢情真",
-    "DateAdded": "2026-11-05T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4381.jpg"
-  },
-  {
-    "ID": 4380,
-    "장르": "B 2026-1",
-    "아티스트": "ABBA",
-    "앨범": "The Definitive Collection [Disc 2]",
-    "DateAdded": "2026-10-11T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4380.jpg"
-  },
-  {
-    "ID": 4379,
-    "장르": "B 2026-1",
-    "아티스트": "ABBA",
-    "앨범": "The Definitive Collection [Disc 1]",
-    "DateAdded": "2026-10-11T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4379.jpg"
-  },
-  {
-    "ID": 4378,
-    "장르": "B 2026-1",
-    "아티스트": "My Dying Bride",
-    "앨범": "Meisterwerk I",
-    "DateAdded": "2026-10-11T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4378.jpg"
-  },
-  {
-    "ID": 4377,
-    "장르": "B 2026-1",
-    "아티스트": "L'Arc～en～Ciel",
-    "앨범": "STAY AWAY",
-    "DateAdded": "2026-10-11T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4377.jpg"
-  },
-  {
-    "ID": 4376,
-    "장르": "B 2026-1",
-    "아티스트": "조용필",
-    "앨범": "30주년 기념음반 Part 3 [Disc 2]",
-    "DateAdded": "2026-10-11T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4376.jpg"
-  },
-  {
-    "ID": 4375,
-    "장르": "B 2026-1",
-    "아티스트": "조용필",
-    "앨범": "30주년 기념음반 Part 3 [Disc 1]",
-    "DateAdded": "2026-10-11T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4375.jpg"
-  },
-  {
-    "ID": 4374,
-    "장르": "B 2026-1",
-    "아티스트": "Karl Münchinger: Stuttgart Chamber Orchestra",
-    "앨범": "Bach: Musical Offering/Mozart: Serenade",
-    "DateAdded": "2026-10-11T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4374.jpg"
-  },
-  {
-    "ID": 4373,
-    "장르": "B 2026-1",
-    "아티스트": "Joe Cocker",
-    "앨범": "Across From Midnight",
-    "DateAdded": "2026-10-11T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4373.jpg"
-  },
-  {
-    "ID": 4372,
-    "장르": "B 2026-1",
-    "아티스트": "Mr. Big",
-    "앨범": "Japandemonium: Raw Like Sushi 3 [Live]",
-    "DateAdded": "2026-10-10T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4372.jpg"
-  },
-  {
-    "ID": 4371,
-    "장르": "B 2026-1",
-    "아티스트": "George Winston",
-    "앨범": "Linus & Lucy: The Music Of Vince Guaraldi",
-    "DateAdded": "2026-10-10T00:00:00Z",
-    "앨범커버URL": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/cdlist/4371.jpg"
   }
 ]
