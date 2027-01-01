@@ -1,5 +1,50 @@
 [
   {
+    "key": 1389,
+    "Genre": "Opera",
+    "Title": "Johann Strauss II: Der Zigeunerbaron / Eichhorn, Jerusalem, Shade [DVD]",
+    "URL": "https://changgo13.tistory.com/1389",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1389.jpg",
+    "Tags": "['Ellen Shade', 'Johann Strauss II', 'Siegfried Jerusalem']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1388,
+    "Genre": "Opera",
+    "Title": "Handel: Semele / Walls, Pearson, Pati [Blu-ray]",
+    "URL": "https://changgo13.tistory.com/1388",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1388.jpg",
+    "Tags": "['Amitai Pati', 'Emma Pearson', 'Handel', 'Peter Walls']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1387,
+    "Genre": "Opera",
+    "Title": "Grétry: Pierre le Grand / Stadler, Mironov, Voznessenskaya [DVD]",
+    "URL": "https://changgo13.tistory.com/1387",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1387.jpg",
+    "Tags": "['Elena Voznessenskaya', 'Gr&eacute;try', 'Maxim Mironov', 'Sergey Stadler']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1386,
+    "Genre": "Opera",
+    "Title": "Cavalli: La Calisto / Jacobs, Bayo, Lippi [DVD]",
+    "URL": "https://changgo13.tistory.com/1386",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1386.jpg",
+    "Tags": "['Mar&iacute;a Bayo', 'Marcello Lippi', 'Ren&eacute; Jacobs', 'Cavalli']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1385,
+    "Genre": "Opera",
+    "Title": "Britten: The Turn of the Screw / Hickox, Padmore, Milne [DVD]",
+    "URL": "https://changgo13.tistory.com/1385",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1385.jpg",
+    "Tags": "['Lisa Milne', 'Mark Padmore', 'Richard Hickox', 'Britten']",
+    "DateAdded": "2027-01-02"
+  },
+  {
     "key": 1384,
     "Genre": "Opera",
     "Title": "Tchaikovsky: None But the Lonely Heart / Olesya Golovneva, Kelsey Lauritano [Blu-ray]",
