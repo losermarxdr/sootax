@@ -1,5 +1,140 @@
 [
   {
+    "key": 1405,
+    "Genre": "Ballets",
+    "Title": "Tchaikovsky: Sleeping Beauty, Op. 66 / Ovsyanikov, Cojocaru, Bonelli [Blu-ray]",
+    "URL": "https://changgo13.tistory.com/1405",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1405.jpg",
+    "Tags": "['Alina Cojocaru', 'Federico Bonelli', 'Marianela Nu&ntilde;ez', 'Tchaikovsky', 'Valeriy Ovsyanikov']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1404,
+    "Genre": "Opera",
+    "Title": "Stravinsky: Le Rossignol / Conlon, Dessay, Urmana [DVD]",
+    "URL": "https://changgo13.tistory.com/1404",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1404.jpg",
+    "Tags": "['James Conlon', 'Marie McLaughlin', 'Natalie Dessay', 'Stravinsky']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1403,
+    "Genre": "Ballets",
+    "Title": "Shostakovich: The Bolt / Sorokin, Yatsenko, Merkuriev [DVD]",
+    "URL": "https://changgo13.tistory.com/1403",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1403.jpg",
+    "Tags": "['Anastasia Yatsenko', 'Andrei Merkuriev', 'Pavel Sorokin', 'Shostakovich']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1402,
+    "Genre": "Opera",
+    "Title": "Shostakovich: Cheryomushki / Rabinovich, Zabotkina, Vasilyev [DVD]",
+    "URL": "https://changgo13.tistory.com/1402",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1402.jpg",
+    "Tags": "['Nikolai Rabinovich', 'Olga Zabotkina', 'Shostakovich', 'Vladimir Vasilyev']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1401,
+    "Genre": "Opera",
+    "Title": "Rossini: La Gazzetta / Barbacini, Forte, Praticò [DVD]",
+    "URL": "https://changgo13.tistory.com/1401",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1401.jpg",
+    "Tags": "['Bruno Pratic&ograve;', 'Cinzia Forte', 'Maurizio Barbacini', 'Rossini']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1400,
+    "Genre": "Opera",
+    "Title": "Rossini: La cambiale di matrimonio / Benedetti Michelangeli, Bordogna, Rancatore [DVD]",
+    "URL": "https://changgo13.tistory.com/1400",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1400.jpg",
+    "Tags": "['Paolo Bordogna', 'Umberto Benedetti Michelangeli', 'D&eacute;sir&eacute;e Rancatore', 'Rossini']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1398,
+    "Genre": "Opera",
+    "Title": "Richard Strauss: Ariadne auf Naxos / von Dohnányi, Magee, Moșuc [DVD]",
+    "URL": "https://changgo13.tistory.com/1398",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1398.jpg",
+    "Tags": "['Christoph von Dohn&aacute;nyi', 'Elena Moșuc', 'Emily Magee', 'Richard Strauss']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1397,
+    "Genre": "Opera",
+    "Title": "Rameau: Les Boréades / Christie, Bonney, Agnew [DVD]",
+    "URL": "https://changgo13.tistory.com/1397",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1397.jpg",
+    "Tags": "['Barbara Bonney', 'Paul Agnew', 'Rameau', 'William Christie', 'Toby Spence']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1396,
+    "Genre": "Opera",
+    "Title": "Rameau: Platée / Minkowski, Agnew, Delunsch [DVD]",
+    "URL": "https://changgo13.tistory.com/1396",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1396.jpg",
+    "Tags": "['Marc Minkowski', 'Mireille Delunsch', 'Paul Agnew', 'Rameau']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1395,
+    "Genre": "Opera",
+    "Title": "Rameau: In Convertendo, grand motet / Christie, Rivenq, Daneman [DVD]",
+    "URL": "https://changgo13.tistory.com/1395",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1395.jpg",
+    "Tags": "['Jeffrey Thompson', 'Nicolas Rivenq', 'Rameau', 'Sophie Daneman', 'William Christie']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1394,
+    "Genre": "Opera",
+    "Title": "Rameau: Castor et Pollux / Rousset, Bjarnason, Neven [DVD]",
+    "URL": "https://changgo13.tistory.com/1394",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1394.jpg",
+    "Tags": "['Anna Maria Panzarella', 'Christophe Rousset', 'Finnur Bjarnason', 'Henk Neven', 'Rameau']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1393,
+    "Genre": "Opera",
+    "Title": "Mozart: Don Giovanni / Metzmacher, Spagnoli, Papatanasiu [DVD]",
+    "URL": "https://changgo13.tistory.com/1393",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1393.jpg",
+    "Tags": "['Charlotte Margiono', 'Ingo Metzmacher', 'Marcel Reijans', 'Mozart', 'Myrt&ograve; Papatanasiu', 'Pietro Spagnoli']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1392,
+    "Genre": "Opera",
+    "Title": "Mozart: Le nozze di Figaro / Metzmacher, Pisaroni, de Niese [DVD]",
+    "URL": "https://changgo13.tistory.com/1392",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1392.jpg",
+    "Tags": "['Danielle de Niese', 'Garry Magee', 'Ingo Metzmacher', 'Luca Pisaroni', 'Mozart']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1391,
+    "Genre": "Opera",
+    "Title": "Mozart: Così fan tutte / Metzmacher, Matthews, Beaumont [DVD]",
+    "URL": "https://changgo13.tistory.com/1391",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1391.jpg",
+    "Tags": "['Ingo Metzmacher', 'Luca Pisaroni', 'Maite Beaumont', 'Mozart', 'Norman Shankle', 'Sally Matthews']",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": 1390,
+    "Genre": "Opera",
+    "Title": "Meyerbeer: Il crociato in Egitto / Villaume, Maniaci, Ciofi [DVD]",
+    "URL": "https://changgo13.tistory.com/1390",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/dvdlist/1390.jpg",
+    "Tags": "['Emmanuel Villaume', 'Michael Maniaci', 'Patrizia Ciofi', 'Meyerbeer']",
+    "DateAdded": "2027-01-02"
+  },
+  {
     "key": 1389,
     "Genre": "Opera",
     "Title": "Johann Strauss II: Der Zigeunerbaron / Eichhorn, Jerusalem, Shade [DVD]",
