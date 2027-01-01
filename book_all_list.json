@@ -14001,5 +14001,38 @@
     "URL": "https://sootax.co.kr/6960",
     "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6960.jpg",
     "DateAdded": "2026-12-27"
+  },
+  {
+    "key": "6973",
+    "NO": "9500010",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "데이비드 흄",
+    "도서명": "인간 지성에 관한 탐구",
+    "URL": "https://sootax.co.kr/6973",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6973.jpg",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": "6974",
+    "NO": "9500020",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "데이비드 흄",
+    "도서명": "도덕 원리에 관한 탐구",
+    "URL": "https://sootax.co.kr/6974",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6974.jpg",
+    "DateAdded": "2027-01-02"
+  },
+  {
+    "key": "6975",
+    "NO": "9500030",
+    "구분NO": "9500000",
+    "구분": "미분류",
+    "저자": "앤 카슨",
+    "도서명": "에로스, 달콤씁쓸한",
+    "URL": "https://sootax.co.kr/6975",
+    "Image": "https://sphrgkgodnqsseekphky.supabase.co/storage/v1/object/public/booklist/6975.jpg",
+    "DateAdded": "2027-01-02"
   }
 ]
